@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dammieartistry.netlify.app/sitemap.xml
